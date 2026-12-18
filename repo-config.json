@@ -6,10 +6,7 @@
     "baseBranches": [
       "main",
       "dev"
-    ],
-    "versioning": {
-      "python": "3.12"
-    }
+    ]
   },
   "scanSettingsSAST": {
     "enableScan": true,
